@@ -18,7 +18,7 @@ My goals are to integrate devices such as a heat pump, lights, and smart plugs i
 # Devices
 * Heat pump - Bosch Compress 5800i AW <https://www.bosch-homecomfort.com/de/de/ocs/wohngebaeude/compress-5800i-aw-19312694-p/>
   * Gateway -  BBQKees Electronics Gateway E32 V2 <https://bbqkees-electronics.nl/>
-    * Integration How to
+    * <a href="#How_to_integrate_the_BBQKees_Electronics_Gateway_E32_V2">How to integrate the BBQKees Electronics Gateway E32 V2</a>
 * Lights - TBD
 * Smart plugs - TBD
 
@@ -27,3 +27,9 @@ My goals are to integrate devices such as a heat pump, lights, and smart plugs i
 * Bosch/Buderus Wärmepumpen <https://bosch-buderus-wp.github.io/>
 * BBQKees Electronics Wiki <https://bbqkees-electronics.nl/wiki/>
 * EMS-ESP Firmware <https://emsesp.org/>
+
+---
+
+<a name="How_to_integrate_the_BBQKees_Electronics_Gateway_E32_V2"></a>
+## Integration How to integrate the BBQKees Electronics Gateway E32 V2
+
