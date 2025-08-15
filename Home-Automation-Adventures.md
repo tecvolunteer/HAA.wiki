@@ -41,7 +41,7 @@ My goals are to integrate devices such as a heat pump, lights, and smart plugs i
 
 
 
-## Setup EMS Gateway
+## How to setup the EMS Gateway BBQKees Electronics Gateway E32 V2
 
 
 - abc
@@ -50,7 +50,7 @@ My goals are to integrate devices such as a heat pump, lights, and smart plugs i
 
 - xyz (pic)
 
-## Intergrate EMS Gateway into HMI
+## How to intergrate the EMS Gateway BBQKees Electronics Gateway E32 V2 into HMI (Home Assistent)
 - abc (pic)
 - xyz (pic)
 
