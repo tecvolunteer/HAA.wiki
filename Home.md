@@ -31,5 +31,5 @@ My goals are to integrate devices such as a heat pump, lights, and smart plugs i
 ---
 
 <a name="How_to_integrate_the_BBQKees_Electronics_Gateway_E32_V2"></a>
-## Integration How to integrate the BBQKees Electronics Gateway E32 V2
+## How to integrate the BBQKees Electronics Gateway E32 V2
 
