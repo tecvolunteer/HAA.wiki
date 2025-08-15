@@ -2,13 +2,13 @@ Welcome to my Home Automation Adventures. If you are like me, new and interested
 
 
 * Hardware
-> Raspberry Pi 3
-16 GB SD-Card
+** Raspberry Pi 3
+*** GB SD-Card
 
 
 * Software
-> Home Assistant
->> test
+** Home Assistant
+*** test
 
 
 * Knowledge Base 
