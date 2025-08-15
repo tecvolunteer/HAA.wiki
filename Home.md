@@ -11,7 +11,7 @@ My goals are to integrate devices such as a heat pump, lights, and smart plugs i
 
 
 # Software
-* Home Assistent
+* Home Assistent <https://www.home-assistant.io/>
   * The Home Assistant Community Store (HACS) <https://www.hacs.xyz/>
   * MQ Telemetry Transport (MQTT) with Mosquitto Broke <https://www.home-assistant.io/integrations/mqtt/>
 
