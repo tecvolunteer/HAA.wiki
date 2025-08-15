@@ -15,5 +15,10 @@ My goals are to integrate devices such as a heat pump, lights, and smart plugs i
   * test
 
 
+# Devices
+* Heat pump - Bosch Compress 5800i AW
+* Lights - TBD
+* Smart plugs - TBD
+
 # Knowledge Base 
-* German
+* 
