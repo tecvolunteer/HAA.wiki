@@ -22,4 +22,4 @@ My goals are to integrate devices such as a heat pump, lights, and smart plugs i
 * Smart plugs - TBD
 
 # Knowledge Base 
-* 
+* BBQKees Electronics Wiki <https://bbqkees-electronics.nl/wiki/>
