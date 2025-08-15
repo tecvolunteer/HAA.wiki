@@ -18,6 +18,7 @@ My goals are to integrate devices such as a heat pump, lights, and smart plugs i
 # Devices
 * Heat pump - Bosch Compress 5800i AW <https://www.bosch-homecomfort.com/de/de/ocs/wohngebaeude/compress-5800i-aw-19312694-p/>
   * Gateway -  BBQKees Electronics Gateway E32 V2 <https://bbqkees-electronics.nl/>
+    * Integration How to
 * Lights - TBD
 * Smart plugs - TBD
 
