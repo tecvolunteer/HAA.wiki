@@ -23,6 +23,7 @@ My goals are to integrate devices such as a heat pump, lights, and smart plugs i
 
 # Knowledge Base 
 * Bosch Smart Home Community <https://community.bosch-smarthome.com/t5/funktionen-und-nutzung/w%C3%A4rmepumpe-compress-6800i-aw/td-p/50081>
+* Optimierung WP-Einstellungen Buderus WLW186i <https://www.haustechnikdialog.de/Forum/t/270919/Optimierung-WP-Einstellungen-Buderus-WLW186i>
 * Bosch/Buderus Wärmepumpen <https://bosch-buderus-wp.github.io/>
 * BBQKees Electronics Wiki <https://bbqkees-electronics.nl/wiki/>
 * EMS-ESP Firmware <https://emsesp.org/>
