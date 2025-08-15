@@ -11,12 +11,13 @@ My goals are to integrate devices such as a heat pump, lights, and smart plugs i
 
 
 # Software
-* Home Assistant
-  * test
-
+* Home Assistent
+  * The Home Assistant Community Store (HACS) <https://www.hacs.xyz/>
+  * MQ Telemetry Transport (MQTT) with Mosquitto Broke <https://www.home-assistant.io/integrations/mqtt/>
 
 # Devices
 * Heat pump - Bosch Compress 5800i AW
+  * Gateway -  BBQKees Electronics Gateway E32 V2
 * Lights - TBD
 * Smart plugs - TBD
 
