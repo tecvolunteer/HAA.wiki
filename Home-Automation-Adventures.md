@@ -9,7 +9,6 @@ My goals are to integrate devices such as a heat pump, lights, and smart plugs i
 * Raspberry Pi 3
   * 16GB SD-Card
 
-
 # Software
 * Home Assistent <https://www.home-assistant.io/>
   * The Home Assistant Community Store (HACS) <https://www.hacs.xyz/>
