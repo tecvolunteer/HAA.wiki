@@ -28,8 +28,6 @@ My goals are to integrate devices such as a heat pump, lights, and smart plugs i
 * BBQKees Electronics Wiki <https://bbqkees-electronics.nl/wiki/>
 * EMS-ESP Firmware <https://emsesp.org/>
 
----
-
 # How to
 <a name="How_to_integrate_the_BBQKees_Electronics_Gateway_E32_V2"></a>
 -  ## How to integrate the BBQKees Electronics Gateway E32 V2
