@@ -46,7 +46,7 @@ My goals are to integrate devices such as a heat pump, lights, and smart plugs i
 - xyz (pic)
 
 ## Intergrate EMS Gateway into HMI
-- abc
-(pic)
+- abc (pic)
 - xyz (pic)
+
 
