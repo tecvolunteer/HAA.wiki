@@ -34,8 +34,7 @@ My goals are to integrate devices such as a heat pump, lights, and smart plugs i
 ## How to integrate the BBQKees Electronics Gateway E32 V2
 
 - Remove front cover
-  - Remove Screw 
-(pic)
+  - Remove Screw ![20250815_114141](https://github.com/user-attachments/assets/349da142-96a5-4eab-8628-f28fad752e6d)
 
 - locate service port (head phone jack)
 (pic)
@@ -48,5 +47,7 @@ My goals are to integrate devices such as a heat pump, lights, and smart plugs i
 ## Intergrate EMS Gateway into HMI
 - abc (pic)
 - xyz (pic)
+
+
 
 
