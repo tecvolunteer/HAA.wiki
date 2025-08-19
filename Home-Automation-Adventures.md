@@ -41,20 +41,10 @@ My goals are to integrate devices such as a heat pump, lights, and smart plugs i
 
 
 ## How to setup the BBQKees Electronics Gateway E32 V2
-<https://bbqkees-electronics.nl/wp-content/uploads/documents/manuals/Bedienungsanleitung-EMS-Gateways.pdf><br>
-<img width="200" alt="2025-08-19 16_24_36-EMS-ESP_devices" src="https://github.com/user-attachments/assets/f90c9b2d-1396-4c26-8100-467fc9f4321f" />
-
-- abc
-(pic)
-
-
-- xyz (pic)
+  - How to setup the BBQKees Electronics Gateway E32 V2 <https://bbqkees-electronics.nl/wp-content/uploads/documents/manuals/Bedienungsanleitung-EMS-Gateways.pdf><br>
+    - Example of the discovered devices<br><img width="200" alt="2025-08-19 16_24_36-EMS-ESP_devices" src="https://github.com/user-attachments/assets/f90c9b2d-1396-4c26-8100-467fc9f4321f" />
 
 ## How to intergrate the BBQKees Electronics Gateway E32 V2 into HMI (Home Assistent)
-<https://bbqkees-electronics.nl/wiki/home-automations/home-assistant-configuration.html><br>
-<img width="200" alt="2025-08-19 16_19_18-Home-Assistent-Boiler-temp-outside_dashboard_marked" src="https://github.com/user-attachments/assets/ccf37f9e-d484-4ce8-87a6-64115ee115a2" />
-
-<img width="200" alt="2025-08-19 16_19_18-Home-Assistent-Boiler-temp-outside_grapf" src="https://github.com/user-attachments/assets/bd404e2d-b480-4bd9-a367-ff622876143a" />
-
-- abc (pic)
-- xyz (pic)
+  - How to setup Home Assistent <https://bbqkees-electronics.nl/wiki/home-automations/home-assistant-configuration.html><br>
+    - Example of the outside temperature reading<br>
+<img width="200" alt="2025-08-19 16_19_18-Home-Assistent-Boiler-temp-outside_dashboard_marked" src="https://github.com/user-attachments/assets/ccf37f9e-d484-4ce8-87a6-64115ee115a2" /><br><img width="200" alt="2025-08-19 16_19_18-Home-Assistent-Boiler-temp-outside_grapf" src="https://github.com/user-attachments/assets/bd404e2d-b480-4bd9-a367-ff622876143a" />
