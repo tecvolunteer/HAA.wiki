@@ -10,6 +10,10 @@ My goals are to integrate devices such as a heat pump, lights, and smart plugs i
   * 16GB SD-Card
 * Virtual Machine in a 3 Node Proxmox Cluster (Production)
 
+# Devices
+* BBQKees Electronics Gateway E32 V2 (EMS)
+
+
 # Software
 * Home Assistent <https://www.home-assistant.io/>
   * The Home Assistant Community Store (HACS) <https://www.hacs.xyz/>
@@ -21,6 +25,8 @@ My goals are to integrate devices such as a heat pump, lights, and smart plugs i
     * <a href="#How_to_integrate_the_BBQKees_Electronics_Gateway_E32_V2">How to integrate the BBQKees Electronics Gateway E32 V2</a>
 * Lights - TBD
 * Smart plugs - TBD
+* Other
+  * Washing Machine - Miele W1 
 
 # Knowledge Base 
 * Bosch Smart Home Community <https://community.bosch-smarthome.com/t5/funktionen-und-nutzung/w%C3%A4rmepumpe-compress-6800i-aw/td-p/50081>
