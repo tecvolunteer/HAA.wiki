@@ -6,8 +6,9 @@ My goals are to integrate devices such as a heat pump, lights, and smart plugs i
 ***
 
 # Hardware
-* Raspberry Pi 3
+* Raspberry Pi 3 (Testing)
   * 16GB SD-Card
+* Virtual Machine in a 3 Node Proxmox Cluster (Production)
 
 # Software
 * Home Assistent <https://www.home-assistant.io/>
