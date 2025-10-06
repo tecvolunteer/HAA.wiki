@@ -26,7 +26,7 @@ My goals are to integrate devices such as a heat pump, lights, and smart plugs i
 * Lights - TBD
 * Smart plugs - TBD
 * Other
-  * Washing Machine - Miele W1 
+  * Washing Machine - Miele W1 (SmartStart/SmartGrid-Funktion)
 
 # Knowledge Base 
 * Bosch Smart Home Community <https://community.bosch-smarthome.com/t5/funktionen-und-nutzung/w%C3%A4rmepumpe-compress-6800i-aw/td-p/50081>
