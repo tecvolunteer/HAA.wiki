@@ -10,10 +10,6 @@ My goals are to integrate devices such as a heat pump, lights, and smart plugs i
   * 16GB SD-Card
 * Virtual Machine in a 3 Node Proxmox Cluster (Production)
 
-# Devices
-* BBQKees Electronics Gateway E32 V2 (EMS)
-
-
 # Software
 * Home Assistent <https://www.home-assistant.io/>
   * The Home Assistant Community Store (HACS) <https://www.hacs.xyz/>
