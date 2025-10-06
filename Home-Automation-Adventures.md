@@ -23,10 +23,10 @@ My goals are to integrate devices such as a heat pump, lights, and smart plugs i
 * Heat pump - Bosch Compress 5800i AW <https://www.bosch-homecomfort.com/de/de/ocs/wohngebaeude/compress-5800i-aw-19312694-p/>
   * Gateway -  BBQKees Electronics Gateway E32 V2 <https://bbqkees-electronics.nl/>
     * <a href="#How_to_integrate_the_BBQKees_Electronics_Gateway_E32_V2">How to integrate the BBQKees Electronics Gateway E32 V2</a>
-* Lights - TBD
-* Smart plugs - TBD
 * Other
   * Washing Machine - Miele W1 (SmartStart/SmartGrid-Funktion)
+* Lights - TBD
+* Smart plugs - TBD
 
 # Knowledge Base 
 * Bosch Smart Home Community <https://community.bosch-smarthome.com/t5/funktionen-und-nutzung/w%C3%A4rmepumpe-compress-6800i-aw/td-p/50081>
